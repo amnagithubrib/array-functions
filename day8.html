@@ -5,11 +5,82 @@
     <title>Array Functions Demo</title>
     <link rel="stylesheet" href="day8.css">
 </head>
+<style>/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Page heading */
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Buttons container */
+#buttons-container {
+    margin-bottom: 20px;
+}
+
+/* Buttons styling */
+#buttons-container button {
+    background-color: #4CAF50; /* Green */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+#buttons-container button:hover {
+    background-color: #45a049;
+}
+
+/* Output box */
+#output {
+    background-color: #fff;
+    border: 2px solid #4CAF50;
+    padding: 20px;
+    margin-top: 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    display: inline-block;
+    min-width: 200px;
+}
+
+/* Explanation box */
+#explanation {
+    background-color: #e7f3e7;
+    border: 2px solid #4CAF50;
+    padding: 15px;
+    margin-top: 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+    min-width: 250px;
+    color: #333;
+}
+</style>
 <body>
     <h1>Array Functions Demo</h1>
-    <div id="buttons-container"></div>
+
+    <div id="buttons-container">
+        <!-- Buttons for array functions -->
+        <button id="btn-sum">Sum Array</button>
+        <button id="btn-average">Average Array</button>
+        <button id="btn-max">Find Max</button>
+        <button id="btn-min">Find Min</button>
+    </div>
+
     <div id="output"></div>
     <div id="explanation"></div>
+
     <script src="day8.js"></script>
 </body>
 </html>
